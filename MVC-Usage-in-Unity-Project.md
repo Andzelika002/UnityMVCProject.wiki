@@ -1,5 +1,4 @@
 ## 🎯 1. Why Use MVC in Unity?
-Using MVC (Model–View–Controller) in a Unity project is a powerful way to structure and scale complex games or simulation systems — especially when your codebase starts growing beyond prototypes or small projects.
 
 Unity’s default workflow (Monobehaviours, Scenes, and Prefabs) tends to blend logic, visuals, and state in the same scripts.
 This quickly becomes hard to maintain.
