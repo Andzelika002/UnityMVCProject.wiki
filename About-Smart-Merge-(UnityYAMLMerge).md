@@ -18,7 +18,7 @@ If two developers modify different properties of a prefab, UnityYAMLMerge can me
 3. Needs proper setup: You must configure your Git merge tool or .gitconfig to call UnityYAMLMerge. Otherwise, Git will just use a standard text merge.
 4. No semantic understanding: It’s structure-aware, not meaning-aware. It won’t know if two visual changes conflict conceptually.
 
-## Set up:
+## ⚙️ Set up:
 1. Add the .gitattributes to the repo
 2. Open Unity → Edit → Project Settings → Editor: 
 * Asset Serialization = Force Text
