@@ -38,11 +38,11 @@ If two developers modify different properties of a prefab, UnityYAMLMerge can me
        git config mergetool.unityyamlmerge.cmd '<path-to-unityyamlmerge> merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"'
        ```
 
-        `<path-to-unityyamlmerge>` e.g. : C:\Program Files\Unity\Editor\<VERSION>\Data\Tools\UnityYAMLMerge.exe
+        `<path-to-unityyamlmerge>` e.g. : C:\Program Files\Unity\Editor\\[VERSION]\Data\Tools\UnityYAMLMerge.exe
 
-        `<path-to-unityyamlmerge>` e.g. : C:\Program Files (x86)\Unity\Editor\<VERSION>\Data\Tools\UnityYAMLMerge.exe
+        `<path-to-unityyamlmerge>` e.g. : C:\Program Files (x86)\Unity\Editor\\[VERSION]\Data\Tools\UnityYAMLMerge.exe
 
-        `<path-to-unityyamlmerge>` e.g. : /Applications/Unity/Hub/Editor/<VERSION>/Contents/Tools/UnityYAMLMerge
+        `<path-to-unityyamlmerge>` e.g. : /Applications/Unity/Hub/Editor/[VERSION]/Contents/Tools/UnityYAMLMerge
 
     2) Or use other option https://docs.unity3d.com/2022.3/Documentation/Manual/SmartMerge.html
        
