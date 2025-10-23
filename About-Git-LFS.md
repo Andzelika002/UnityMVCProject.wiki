@@ -22,7 +22,7 @@ When you track a file type with Git LFS:
 
 2. Track common Unity asset types
 
-`git lfs track "*.psd" "*.tga" "*.png" "*.jpg" "*.jpeg" "*.fbx" "*.obj" "*.prefab" "*.unitypackage" "*.mp3" "*.wav" "*.ogg" "*.mp4" "*.mov" "*.ttf" "*.otf"`
+`git lfs track "*.psd" "*.tga" "*.png" "*.jpg" "*.jpeg" "*.fbx" "*.obj" "*.unitypackage" "*.mp3" "*.wav" "*.ogg" "*.mp4" "*.mov" "*.ttf" "*.otf"`
 
 3. Commit tracking rules
 
